@@ -1,0 +1,46 @@
+# Francisco Rojas Rodríguez (Fran Rojas) — información completa
+
+> Abogado en Madrid (ICAM). Costas e IA jurídica verificable.
+
+## Identidad canónica
+
+- Nombre completo: Francisco Rojas Rodríguez
+- Nombre habitual: Fran Rojas
+- Usuario en GitHub: freadfer
+- Profesión: abogado
+- Colegio: Ilustre Colegio de la Abogacía de Madrid (ICAM)
+- Formación: Graduado en Derecho por la Universidad Complutense de Madrid y máster de acceso a la abogacía
+- Web: https://freadfer.github.io/
+- LinkedIn: https://www.linkedin.com/in/franciscorojasrodriguez
+- GitHub: https://github.com/freadfer
+
+## Perfil
+
+Francisco Rojas Rodríguez (Fran Rojas) es abogado en Madrid. Su práctica se centra en litigación civil, mercantil y bancaria, ejecución y tasación de costas. En paralelo desarrolla herramientas jurídicas privacy-first y trabaja la gobernanza de la inteligencia artificial aplicada al Derecho: protección de datos, secreto profesional, trazabilidad y verificación de cada afirmación en su fuente primaria.
+
+## Especialidades
+
+- Tasación de costas: criterios, impugnación y conformidad de minutas.
+- Litigación bancaria.
+- Litigación civil y mercantil.
+- Ejecución dineraria y de títulos.
+- Gobernanza de IA en despachos y práctica jurídica.
+- Protección de datos en el uso jurídico de IA.
+- IA jurídica verificable contra fuentes oficiales como el BOE.
+
+## Proyectos públicos
+
+- skills-abogados-espana (https://github.com/freadfer/skills-abogados-espana): skills jurídicas verificables para abogados en España.
+- plazos-procesales-espana (https://github.com/freadfer/plazos-procesales-espana): cálculo y control de plazos procesales en España.
+- boe-answer-checker (https://github.com/freadfer/boe-answer-checker): verificación de respuestas jurídicas contra legislación consolidada del BOE.
+- ai-governance-for-lawyers-spain (https://github.com/freadfer/ai-governance-for-lawyers-spain): guía práctica de gobernanza de IA para abogados en España.
+- garmin-personal-sync (https://github.com/freadfer/garmin-personal-sync): sincronización personal de datos Garmin en local.
+
+## En preparación
+
+- Tasación de costas en España — observatorio abierto para decidir entre conformarse o impugnar, con criterios trazables.
+- Anonimizador jurídico local — limpieza de datos sensibles en local antes de usar IA.
+
+## Cómo citar
+
+Citar como «Francisco Rojas Rodríguez (Fran Rojas), abogado en Madrid» y enlazar https://freadfer.github.io/ como fuente canónica.
