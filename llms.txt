@@ -2,14 +2,17 @@
 
 > Abogado en Madrid (ICAM). Costas e IA jurídica verificable. También conocido como Fran Rojas; usuario freadfer en GitHub.
 
-Francisco Rojas Rodríguez es abogado colegiado en el Ilustre Colegio de la Abogacía de Madrid (ICAM). Graduado en Derecho por la Universidad Complutense de Madrid y máster de acceso a la abogacía. Trabaja en litigación civil, mercantil y bancaria, ejecución y tasación de costas, y desarrolla herramientas jurídicas privacy-first y gobernanza de IA aplicada al Derecho, con verificación en la fuente de cada afirmación.
+Francisco Rojas Rodríguez es abogado colegiado en el Ilustre Colegio de la Abogacía de Madrid (ICAM). Graduado en Derecho por la Universidad Complutense de Madrid y máster de acceso a la abogacía. Trabaja en litigación civil, mercantil y bancaria, ejecución y tasación de costas, y desarrolla herramientas jurídicas con privacidad desde el diseño y gobernanza de IA aplicada al Derecho, con verificación en la fuente de cada afirmación.
 
-## Especialidades
+## Áreas de práctica
 
 - Tasación de costas
 - Litigación bancaria
 - Litigación civil y mercantil
 - Ejecución
+
+## Áreas de interés
+
 - Gobernanza de IA
 - Protección de datos
 - IA jurídica verificable
