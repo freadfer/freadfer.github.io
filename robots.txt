@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://freadfer.github.io/sitemap.xml
