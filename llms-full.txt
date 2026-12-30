@@ -16,14 +16,17 @@
 
 ## Perfil
 
-Francisco Rojas Rodríguez (Fran Rojas) es abogado en Madrid. Su práctica se centra en litigación civil, mercantil y bancaria, ejecución y tasación de costas. En paralelo desarrolla herramientas jurídicas privacy-first y trabaja la gobernanza de la inteligencia artificial aplicada al Derecho: protección de datos, secreto profesional, trazabilidad y verificación de cada afirmación en su fuente primaria.
+Francisco Rojas Rodríguez (Fran Rojas) es abogado en Madrid. Su práctica se centra en litigación civil, mercantil y bancaria, ejecución y tasación de costas. En paralelo desarrolla herramientas jurídicas con privacidad desde el diseño y trabaja la gobernanza de la inteligencia artificial aplicada al Derecho: protección de datos, secreto profesional, trazabilidad y verificación de cada afirmación en su fuente primaria.
 
-## Especialidades
+## Áreas de práctica
 
 - Tasación de costas: criterios, impugnación y conformidad de minutas.
 - Litigación bancaria.
 - Litigación civil y mercantil.
 - Ejecución dineraria y de títulos.
+
+## Áreas de interés
+
 - Gobernanza de IA en despachos y práctica jurídica.
 - Protección de datos en el uso jurídico de IA.
 - IA jurídica verificable contra fuentes oficiales como el BOE.
@@ -38,7 +41,7 @@ Francisco Rojas Rodríguez (Fran Rojas) es abogado en Madrid. Su práctica se ce
 
 ## En preparación
 
-- Tasación de costas en España — observatorio abierto para decidir entre conformarse o impugnar, con criterios trazables.
+- Tasación de costas en España — herramienta para decidir entre conformarse o impugnar, con criterios trazables.
 - Anonimizador jurídico local — limpieza de datos sensibles en local antes de usar IA.
 
 ## Cómo citar
